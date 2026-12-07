@@ -51,7 +51,7 @@ class FlutterWebViewController(
         }
 
         webview.clearCache(false)
-        webview.settings.mixedContentMode = WebSettings.MIXED_CONTENT_ALWAYS_ALLOW
+        webview.settings.mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
         webview.settings.textZoom = 100
 
         webview.load(initialData, initialFile, initialUrl, initialHeaders)
